@@ -148,4 +148,10 @@ const ARTICLES = [
     fichier: "articles/2026-11-10-Risques-hydryque-anticipation.pdf",
     resume: "Chaque saison des pluies ramène les mêmes quartiers sous l’eau et les mêmes versants en mouvement. Le problème n’est pas l’absence de textes : trois organes de coordination existent depuis 2010 sous la tutelle de l’Intérieur, sans production visible. Cette analyse propose six mesures, à commencer par une carte d’aléa opposable par bassin versant."
   },
+   {
+    titre: "Le foncier numérique au Gabon : comprendre les enjeux, construire une stratégie et la mettre en œuvre, collection « Grand format",
+    date: "2026-12-26",
+    fichier: "articles/2026-12-26-Grand-format-Foncier-numerique-Gabon.pdf",
+    resume: "60 ans après les lois de 1963, le Gabon ne compte qu'environ 49 000 titres fonciers pour 3,5 millions d'habitants, et il collecte moins du quart du potentiel de l'impôt foncier. Ce grand format montre comment l'ordonnance de février 2026 et la régularisation de masse peuvent déboucher sur un véritable système d'information foncier, et propose une méthode, une boîte à outils et dix actions pour y parvenir."
+  },
 ];
